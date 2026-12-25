@@ -1,0 +1,214 @@
+[
+  [
+    "HELLO.",
+    {
+      "head": { "position": [20, 0], "mode": 1, "rotation": 90 },
+      "lefthand": { "position": [-156, -350], "mode": 1, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "I HAVE BEEN EXPECTING YOU.",
+    {
+      "head": { "position": [20, 0], "mode": 1, "rotation": 90 },
+      "lefthand": { "position": [-156, -56], "mode": 1, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  ["I KNOW YOU HAVE BEEN EXPECTING ME AS WELL.", {}],
+  [
+    "OR, RATHER, SOMETHING FROM ME.",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -128], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "IT IS THAT TIME OF YEAR AGAIN, YES?",
+    {
+      "head": { "position": [72, -3], "mode": 5, "rotation": 90 },
+      "lefthand": { "position": [-150, -400], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [180, -127], "mode": 2, "rotation": 90 }
+    }
+  ],
+  [
+    "WOULD YOU MIND TELLING ME WHO YOU ARE?",
+    {
+      "head": { "position": [-54, -16], "mode": 3, "rotation": 90 },
+      "lefthand": { "position": [-150, -400], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [36, -52], "mode": 2, "rotation": 90 }
+    },
+    true
+  ],
+  [
+    "\"{fella}...\"",
+    {
+      "head": { "position": [-56, -27], "mode": 3, "rotation": 85 },
+      "lefthand": { "position": [-150, -400], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [62, -400], "mode": 2, "rotation": 100 }
+    }
+  ],
+  [
+    "WHAT A BEAUTIFUL ALIAS!",
+    {
+      "head": { "position": [50, -10], "mode": 5, "rotation": 101 },
+      "lefthand": { "position": [-230, -350], "mode": 3, "rotation": 90 },
+      "righthand": { "position": [172, -66], "mode": 2, "rotation": 90 }
+    }
+  ],
+  [
+    "HOW ABOUT \"{fella}...\" FOR SHORTHAND.",
+    {
+      "head": { "position": [20, -30], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-230, -350], "mode": 1, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "YES, I DO INDEED HAVE SOMETHING FOR YOU, {fella}.",
+    {
+      "head": { "position": [-68, -56], "mode": 4, "rotation": 90 },
+      "lefthand": { "position": [-126, -191], "mode": 3, "rotation": 90 },
+      "righthand": { "position": [-2, -400], "mode": 3, "rotation": 90 }
+    }
+  ],
+  [
+    "WHY DONT YOU TAKE A LOOK INSIDE?",
+    {
+      "head": { "position": [87, 4], "mode": 5, "rotation": 90 },
+      "lefthand": { "position": [-124, -8], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "NO, NO, THAT CAN'T BE RIGHT.",
+    {
+      "head": { "position": [-68, -56], "mode": 4, "rotation": 90 },
+      "lefthand": { "position": [-126, -191], "mode": 3, "rotation": 90 },
+      "righthand": { "position": [-2, -400], "mode": 3, "rotation": 90 }
+    }
+  ],
+  [
+    "THERE IS NOTHING HERE UNDER \"{fella}.\"",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "MAYBE YOU'VE MADE A TYPING MISTAKE..?",
+    {
+      "head": { "position": [-54, -16], "mode": 3, "rotation": 90 },
+      "lefthand": { "position": [-150, -400], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [36, -52], "mode": 2, "rotation": 90 }
+    },
+    true
+  ],
+  [
+    "VERY FUNNY. HA HA.",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "WHAT IS  Y O U R  ALIAS?",
+    {
+      "head": { "position": [-54, -16], "mode": 3, "rotation": 90 },
+      "lefthand": { "position": [-150, -400], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [36, -52], "mode": 2, "rotation": 90 }
+    },
+    true
+  ],
+  [
+    "NICE WEBSITE, BY THE WAY.",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "NICE HAIR.",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "GIVE THAT \"RED\" KID MY REGARDS.",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "...I WAS INFORMED THAT I SHOULD MENTION \"PLASMA\" TO YOU.",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "ANSWER HONESTLY NEXT TIME, \"BELPHEGOR\".",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "HOW'S YOUR GRAND DAD?",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "I'M SURE I'M A FAMILIAR FACE TO YOU.",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "HOPEFULLY IT'LL HAPPEN SOONER THAN LATER.",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "YOU SLY DOG.",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "YOU'D BETTER INCLUDE ME IN THAT GAME OF YOURS!",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ],
+  [
+    "I HEAR IT'S YOUR BIRTHDAY, TOO. LUCKY YOU!",
+    {
+      "head": { "position": [20, -28], "mode": 2, "rotation": 90 },
+      "lefthand": { "position": [-150, -350], "mode": 2, "rotation": 90 },
+      "righthand": { "position": [230, -350], "mode": 1, "rotation": 90 }
+    }
+  ]
+]
