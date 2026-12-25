@@ -111,10 +111,10 @@
       border-radius: 4px;
     }
     .control-button-highlight:hover {
-      background: #ff572626;
+      background: #00000026;
     }
     .control-button-highlight.active {
-      background: #ff572659;
+      background: #00000059;
     }
     .fullscreen-button {
       background: white;
@@ -132,13 +132,13 @@
       cursor: auto;
     }
     .sc-monitor-root[data-opcode^="data_"] .sc-monitor-value-color {
-      background-color: var(--sc-monitor-color, #ff8c1a);
+      background-color: var(--sc-monitor-color, #000000);
     }
     .sc-monitor-row-value-outer {
-      background-color: var(--sc-monitor-color, #fc662c);
+      background-color: var(--sc-monitor-color, #000000);
     }
     .sc-monitor-row-value-editing .sc-monitor-row-value-outer {
-      background-color: var(--sc-monitor-color, #e25b27);
+      background-color: var(--sc-monitor-color, #000000);
       filter: brightness(0.9);
     }
     
@@ -222,7 +222,7 @@
       };
 
       scaffolding.setUsername("player####".replace(/#/g, () => Math.floor(Math.random() * 10)));
-      scaffolding.setAccentColor("#ff5726");
+      scaffolding.setAccentColor("#000000");
 
       try {
         scaffolding.addCloudProvider(new Scaffolding.Cloud.WebSocketProvider(["wss://clouddata.turbowarp.org","wss://clouddata.turbowarp.xyz"], "p4-@gift2026.sb3"));
