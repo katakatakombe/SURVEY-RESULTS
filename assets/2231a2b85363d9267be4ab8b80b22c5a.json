@@ -1,0 +1,90 @@
+{
+  "carrion": {
+    "chara": "thungler",
+
+    "color": "#30D5C8",
+    "colornumber": "111",
+
+    "message": ""
+  },
+  "coney": {
+    "chara": "jacko",
+
+    "color": "#ff8b59",
+    "colornumber": "13",
+
+    "message": ""
+  },
+  "hazel": {
+    "chara": "jasmine",
+
+    "color": "#a457e6",
+    "colornumber": "154",
+
+    "message": ""
+  },
+  "blowfl": {
+    "chara": "shmungler",
+
+    "color": "#33d669",
+    "colornumber": "79",
+
+    "message": ""
+  },
+  "kiko": {
+    "chara": "reid",
+
+    "color": "#ef2222",
+    "colornumber": "0",
+
+    "message": ""
+  },
+  "klad": {
+    "chara": "jacko",
+
+    "color": "#563535",
+    "colornumber": "24",
+
+    "message": ""
+  },
+  "ronnnee": {
+    "chara": "benji",
+
+    "color": "#837f93",
+    "special": "gray",
+
+    "message": ""
+  },
+  "atticus": {
+    "chara": "benji",
+
+    "color": "#ef2222",
+    "colornumber": "0",
+
+    "message": ""
+  },
+  "heyo": {
+    "chara": "benji",
+
+    "color": "#ef2222",
+    "colornumber": "0",
+
+    "message": ""
+  },
+  "guest": {
+    "chara": "reid",
+
+    "color": "#dcc1d4",
+    "special": "lilac",
+
+    "message": ""
+  },
+  "sam": {
+    "chara": "jasmine",
+
+    "color": "#5c3d45",
+    "colornumber": "24",
+
+    "message": ""
+  }
+}
